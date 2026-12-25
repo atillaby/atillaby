@@ -13,6 +13,7 @@ Building AI-powered products that make digital intelligence, finance, automation
       <strong><a href="https://awoscan.com">AwoScan</a></strong><br>
       Digital intelligence for continuous growth.<br><br>
       SEO · GEO · AI visibility · Competitive intelligence<br><br>
+      <a href="https://github.com/awoscan">GitHub organization</a> ·
       <a href="https://github.com/atillaby/awoscan-docs">Public documentation</a> ·
       <a href="https://awoscan.com/en/integrations/kling-ai">Integrations</a>
     </td>
